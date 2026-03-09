@@ -2,7 +2,8 @@ venv/
 .venv/
 __pycache__/
 *.pyc
-.env
 *.log
 .DS_Store
 data/
+config.bat
+node_modules

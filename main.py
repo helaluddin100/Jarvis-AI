@@ -11,6 +11,8 @@ def main():
     print("Loading... (config from config.py)")
     try:
         from src.voice_agent import run_jarvis
+import utils.transport
+import utils.session
         run_jarvis()
     except ImportError as e:
         print("Module not ready:", e)
